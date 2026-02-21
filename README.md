@@ -60,7 +60,7 @@ src/
 
 ## 👤 Author 
 📧 vijaypattar2451@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/vijaypattar51)
+🔗 [LinkedIn](www.linkedin.com/in/vijay-pattar) | [GitHub](https://github.com/vijaypattar51)
 
 ## 📄 License
 This project is open source and available under the [MIT License](LICENSE).
